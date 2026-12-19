@@ -4,6 +4,9 @@
 
 ### Plataforma EAD para capacitação de gestores públicos
 
+![Print do sistema](print.png)
+
+
 **Cursos em vídeo, trilhas de aprendizagem, pesquisas, suporte e certificados verificáveis, tudo em um só lugar.**
 
 <br>
