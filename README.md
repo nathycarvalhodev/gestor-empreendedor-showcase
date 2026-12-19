@@ -36,11 +36,13 @@
 ## 📖 Sumário
 
 - [O que é este projeto](#-o-que-é-este-projeto)
+- [Galeria de telas](#-galeria-de-telas)
 - [Para quem ele foi feito](#-para-quem-ele-foi-feito)
 - [O problema que ele resolve](#-o-problema-que-ele-resolve)
 - [Mapa das áreas por perfil](#-mapa-das-áreas-por-perfil)
 - [Funcionalidades detalhadas](#-funcionalidades-detalhadas-por-área)
 - [Fluxos passo a passo](#-fluxos-passo-a-passo)
+- [Resultados e impacto](#-resultados-e-impacto)
 - [Stack utilizada](#-stack-utilizada)
 - [Arquitetura de um jeito simples](#-arquitetura-de-um-jeito-simples)
 - [Meu papel no projeto](#-meu-papel-no-projeto)
@@ -66,6 +68,34 @@ Na prática, a plataforma reúne:
 - 🔎 **Auditoria** das ações administrativas, para saber quem fez o quê
 
 Eu construí e evoluí essa plataforma como desenvolvedora fullstack, e este README é o manual dela. Aqui eu explico cada área com calma, do jeito que eu gostaria de ler se estivesse conhecendo o sistema pela primeira vez.
+
+## 🖼️ Galeria de telas
+
+Um passeio visual pela plataforma, na ordem em que uma pessoa costuma conhecer o sistema: primeiro a vitrine pública, depois a visão da gestão, o curso por dentro e, por fim, a aula. Todas as telas abaixo foram capturadas da demonstração pública, com dados de exemplo criados só para mostrar o funcionamento.
+
+### 1. Página inicial pública
+
+![Página inicial pública do Gestor Empreendedor](home.png)
+
+*Legenda: a porta de entrada do programa. A página inicial apresenta a proposta de capacitação para liderar o empreendedorismo nos municípios fluminenses, com atalhos para cursos e categorias e um botão direto para o painel. Logo abaixo, os cartões resumem a promessa da plataforma: conteúdo de qualidade, participação ativa, acompanhamento e comunidade.*
+
+### 2. Painel da administração
+
+![Painel da administração do Gestor Empreendedor](print.png)
+
+*Legenda: a sala da direção. O painel administrativo mostra a visão geral da plataforma em cartões, com alunos, cursos, atividades entregues e itens aguardando revisão, além de ações rápidas e da atividade recente. No menu lateral ficam cursos, usuários, tickets, certificados, pesquisas, relatórios, modelo de certificado, auditoria e painéis analíticos. Os números da imagem são da demonstração, não de uma turma real.*
+
+### 3. Página do curso
+
+![Página do curso na área do aluno](curso.png)
+
+*Legenda: o curso por dentro. A página mostra a capa, a quantidade de aulas e a barra de progresso geral, para o aluno saber num olhar quanto já avançou e quanto falta. Abaixo, cada módulo lista suas aulas com selo de status, como entregue, e o botão para revisar ou continuar.*
+
+### 4. Página da aula
+
+![Página da aula com materiais de apoio e trilha lateral](aula.png)
+
+*Legenda: a sala de aula em si. No centro ficam o título, a descrição, o aviso de atividade aprovada e os materiais de apoio para baixar. Na lateral, a trilha do módulo mostra as aulas em ordem, com marca de concluída nas que já foram feitas, para o aluno nunca se perder no caminho.*
 
 ## 👥 Para quem ele foi feito
 
@@ -271,6 +301,32 @@ Esse desenho resolve o problema clássico do certificado falso: o papel pode at�
 5. O aluno recebe a resposta e continua a conversa no mesmo lugar
 6. Quando o problema se resolve, o operador encerra o ticket
 7. As métricas de atendimento são atualizadas para a coordenação acompanhar
+
+## 🌱 Resultados e impacto
+
+Sem inventar número bonito: eu não afirmo quantidade de alunos formados, percentual de conclusão ou economia gerada, porque esses dados são do programa e não tenho como comprovar cada um aqui. O impacto que eu posso descrever com honestidade é o que a plataforma muda na prática de quem capacita e de quem aprende.
+
+### Capacitação de gestores públicos em plataforma própria
+
+O programa ganha uma casa própria na internet, em vez de depender de ferramentas genéricas e arquivos espalhados. Os gestores públicos encontram os cursos organizados por categoria e por trilha, assistem às aulas em vídeo no próprio ritmo, baixam os materiais de apoio e enviam as atividades no mesmo lugar onde estudam. Para quem coordena, cursos, módulos e aulas são criados e reordenados num painel só, sem precisar de conhecimento técnico para montar uma nova turma ou atualizar um conteúdo.
+
+### Certificado verificável gerando confiança
+
+O certificado deixa de ser apenas um arquivo bonito e passa a carregar um código que qualquer pessoa pode conferir na página pública de verificação, sem login e sem precisar ligar para a secretaria. Isso gera confiança dos dois lados: o gestor que concluiu o curso apresenta um documento que se prova sozinho, e quem recebe esse certificado, como um órgão público ou um processo seletivo, confirma a autenticidade em segundos. A análise da equipe antes da emissão fecha o ciclo, porque o certificado só nasce depois da conferência da conclusão.
+
+### Progresso acompanhado, sem planilha paralela
+
+Cada aula assistida, atividade enviada e presença registrada alimenta o progresso do aluno automaticamente. O aluno enxerga quanto já fez e quanto falta, o que ajuda a manter o ritmo até o fim da trilha. A equipe acompanha alunos, atividades e solicitações pelas telas próprias, com relatórios e dashboards para enxergar a operação inteira. O suporte por tickets e as pesquisas dentro da plataforma completam esse acompanhamento, porque dúvida, avaliação e aprendizado ficam registrados no mesmo sistema, com histórico e responsável.
+
+| Antes, no improviso | Com a plataforma |
+| --- | --- |
+| Presença e conclusão controladas em planilha | Progresso e presença registrados aula a aula, no próprio sistema |
+| Certificado enviado como arquivo solto, sem prova | Certificado com código de verificação pública |
+| Dúvida do aluno espalhada em vários canais | Suporte por tickets, com conversa, anexos e status |
+| Pesquisa de avaliação fora do curso | Pesquisas ligadas ao aluno e ao curso, dentro da plataforma |
+| Coordenação decidindo sem visão do todo | Dashboards, relatórios e auditoria das ações administrativas |
+
+Resumindo com os pés no chão: o resultado da plataforma é organizar a capacitação de ponta a ponta, da matrícula ao certificado verificável, com o progresso de cada gestor acompanhado pelo aluno e pela equipe. É esse desenho, e não um número de vitrine, que eu apresento como impacto do projeto.
 
 ## 🧰 Stack utilizada
 
