@@ -56,7 +56,7 @@
 
 ## 💡 What this project is
 
-Gestor Empreendedor is a distance learning platform, a complete e-learning system, created to train public managers. Think of it as an entire online school: it has the public showcase with the courses, the student's classroom, the front office that assists people and keeps things organized, and the management that runs everything.
+Gestor Empreendedor is a distance learning platform, a complete e-learning system, created to train public managers. Think of it as an entire online school: it has the public page with the courses, the student's classroom, the front office that assists people and keeps things organized, and the management that runs everything.
 
 In practice, the platform brings together:
 
@@ -73,7 +73,7 @@ I built and evolved this platform as a fullstack developer, and this README is i
 
 ## 🖼️ Screen gallery
 
-A visual tour of the platform, in the order in which a person usually gets to know the system: first the public showcase, then the management view, the course from the inside and, finally, the lesson. All the screens below were captured from the public demo, with sample data created only to show how it works.
+A visual tour of the platform, in the order in which a person usually gets to know the system: first the public page, then the management view, the course from the inside and, finally, the lesson. All the screens below were captured from the public demo, with sample data created only to show how it works.
 
 ### 1. Public home page
 
@@ -328,7 +328,7 @@ Each lesson watched, activity submitted and attendance recorded feeds the studen
 | Evaluation survey outside the course | Surveys linked to the student and the course, inside the platform |
 | Coordination deciding without a view of the whole | Dashboards, reports and audit trail of administrative actions |
 
-Summing up with both feet on the ground: the platform's result is organizing the training end to end, from enrollment to the verifiable certificate, with each manager's progress followed by the student and by the team. It is this design, and not a showcase number, that I present as the project's impact.
+Summing up with both feet on the ground: the platform's result is organizing the training end to end, from enrollment to the verifiable certificate, with each manager's progress followed by the student and by the team. It is this design, and not a made up number to impress, that I present as the project's impact.
 
 ## 🧰 Stack used
 
@@ -380,7 +380,7 @@ Some decisions I made that make a difference day to day:
 
 ## 🙋 My role in the project
 
-I am Nathália Carvalho, a junior fullstack developer and also a Biology teacher. I worked at Territorialize from August 2025 to May 2026, where I led the junior automation and AI team, and it was in that context that I built and evolved Gestor Empreendedor.
+I am Nathália Carvalho, a software engineer and junior fullstack developer and also a Biology teacher. I worked at Territorialize from August 2025 to May 2026, where I led the junior automation and AI team, and it was in that context that I built and evolved Gestor Empreendedor.
 
 My work on the project included:
 
@@ -420,7 +420,7 @@ I prefer to be transparent about what this repository shows and what it does not
 - **The demo uses sample data.** It serves to navigate and understand the flows. It is not the program's real operating environment.
 - **Not everything that exists in production appears in the demo.** Real integrations and data stay out of the public version, for security and privacy.
 - **I will not invent a pretty number.** I do not claim a number of students, savings generated or a result I cannot prove. What I claim is what is here: the screens, the flows and the decisions I made.
-- **It is a living project in my trajectory.** It represents my real level today: a junior fullstack developer, with practical experience in automation, AI and educational products, learning and evolving with each delivery.
+- **It is a living project in my trajectory.** It represents my real level today: a software engineer and junior fullstack developer, with practical experience in automation, AI and educational products, learning and evolving with each delivery.
 
 ## 👩‍💻 About me
 

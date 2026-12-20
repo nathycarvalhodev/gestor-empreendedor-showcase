@@ -56,7 +56,7 @@
 
 ## 💡 O que é este projeto
 
-O Gestor Empreendedor é uma plataforma de ensino a distância, uma EAD completa, criada para capacitar gestores públicos. Pense nela como uma escola online inteira: tem a vitrine pública com os cursos, a sala de aula do aluno, a secretaria que atende e organiza, e a direção que administra tudo.
+O Gestor Empreendedor é uma plataforma de ensino a distância, uma EAD completa, criada para capacitar gestores públicos. Pense nela como uma escola online inteira: tem a página pública com os cursos, a sala de aula do aluno, a secretaria que atende e organiza, e a direção que administra tudo.
 
 Na prática, a plataforma reúne:
 
@@ -73,7 +73,7 @@ Eu construí e evoluí essa plataforma como desenvolvedora fullstack, e este REA
 
 ## 🖼️ Galeria de telas
 
-Um passeio visual pela plataforma, na ordem em que uma pessoa costuma conhecer o sistema: primeiro a vitrine pública, depois a visão da gestão, o curso por dentro e, por fim, a aula. Todas as telas abaixo foram capturadas da demonstração pública, com dados de exemplo criados só para mostrar o funcionamento.
+Um passeio visual pela plataforma, na ordem em que uma pessoa costuma conhecer o sistema: primeiro a página pública, depois a visão da gestão, o curso por dentro e, por fim, a aula. Todas as telas abaixo foram capturadas da demonstração pública, com dados de exemplo criados só para mostrar o funcionamento.
 
 ### 1. Página inicial pública
 
@@ -328,7 +328,7 @@ Cada aula assistida, atividade enviada e presença registrada alimenta o progres
 | Pesquisa de avaliação fora do curso | Pesquisas ligadas ao aluno e ao curso, dentro da plataforma |
 | Coordenação decidindo sem visão do todo | Dashboards, relatórios e auditoria das ações administrativas |
 
-Resumindo com os pés no chão: o resultado da plataforma é organizar a capacitação de ponta a ponta, da matrícula ao certificado verificável, com o progresso de cada gestor acompanhado pelo aluno e pela equipe. É esse desenho, e não um número de vitrine, que eu apresento como impacto do projeto.
+Resumindo com os pés no chão: o resultado da plataforma é organizar a capacitação de ponta a ponta, da matrícula ao certificado verificável, com o progresso de cada gestor acompanhado pelo aluno e pela equipe. É esse desenho, e não um número inventado para impressionar, que eu apresento como impacto do projeto.
 
 ## 🧰 Stack utilizada
 
@@ -380,7 +380,7 @@ Algumas decisões que eu tomei e que fazem diferença no dia a dia:
 
 ## 🙋 Meu papel no projeto
 
-Eu sou a Nathália Carvalho, desenvolvedora fullstack júnior e também professora de Biologia. Trabalhei na Territorialize de agosto de 2025 a maio de 2026, onde liderei a equipe júnior de automação e IA, e foi nesse contexto que construí e evoluí o Gestor Empreendedor.
+Eu sou a Nathália Carvalho, engenheira de software e desenvolvedora fullstack júnior e também professora de Biologia. Trabalhei na Territorialize de agosto de 2025 a maio de 2026, onde liderei a equipe júnior de automação e IA, e foi nesse contexto que construí e evoluí o Gestor Empreendedor.
 
 Minha atuação no projeto incluiu:
 
@@ -420,11 +420,11 @@ Prefiro ser transparente sobre o que este repositório mostra e o que ele não m
 - **A demonstração usa dados de exemplo.** Ela serve para navegar e entender os fluxos. Não é o ambiente real de operação do programa.
 - **Nem tudo que existe em produção aparece na demonstração.** Integrações e dados reais ficam fora da versão pública, por segurança e privacidade.
 - **Não vou inventar número bonito.** Não afirmo quantidade de alunos, economia gerada ou resultado que eu não possa comprovar. O que eu afirmo é o que está aqui: as telas, os fluxos e as decisões que eu tomei.
-- **É um projeto vivo na minha trajetória.** Ele representa meu nível real hoje: desenvolvedora fullstack júnior, com experiência prática em automação, IA e produto educacional, aprendendo e evoluindo a cada entrega.
+- **É um projeto vivo na minha trajetória.** Ele representa meu nível real hoje: engenheira de software e desenvolvedora fullstack júnior, com experiência prática em automação, IA e produto educacional, aprendendo e evoluindo a cada entrega.
 
 ## 👩‍💻 Sobre mim
 
-Sou a **Nathália Carvalho de Albuquerque**, desenvolvedora fullstack com foco em automação, IA e produtos de educação. Também sou professora de Biologia, formada pela UERJ, e acredito que tecnologia boa é a que a pessoa comum consegue usar sem manual. Ironicamente, este README é um manual. Mas é porque eu gosto de explicar bem as coisas.
+Sou a **Nathália Carvalho de Albuquerque**, engenheira de software e desenvolvedora fullstack com foco em automação, IA e produtos de educação. Também sou professora de Biologia, formada pela UERJ, e acredito que tecnologia boa é a que a pessoa comum consegue usar sem manual. Ironicamente, este README é um manual. Mas é porque eu gosto de explicar bem as coisas.
 
 - 💼 LinkedIn: [linkedin.com/in/nathalia-carvalho-de-albuquerque](https://www.linkedin.com/in/nathalia-carvalho-de-albuquerque/)
 - 🐙 GitHub: [github.com/nathycarvalhodev](https://github.com/nathycarvalhodev)
